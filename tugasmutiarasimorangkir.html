@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Diri | Enjel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #333;
+    }
+
+    .card {
+      background: #fff;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 20px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .profile {
+      background: linear-gradient(135deg, #43cea2, #185a9d);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #fff;
+      margin-bottom: 20px;
+    }
+
+    .profile h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .profile p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    .content {
+      padding: 40px;
+    }
+
+    .content h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #764ba2;
+    }
+
+    .content section {
+      margin-bottom: 25px;
+    }
+
+    .content ul {
+      list-style: none;
+    }
+
+    .content ul li {
+      margin-bottom: 8px;
+    }
+
+    .content ul li span {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: #764ba2;
+      color: #fff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      margin-top: 20px;
+      color: #777;
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="profile">
+      <img src="imagess/mutica.jpg" alt="Foto Profil">
+      <h2>Mutiara</h2>
+      <p>Pelajar |  Mahasiswi</p>
+    </div>
+
+    <div class="content">
+      <section>
+        <h3>👤 Tentang Saya</h3>
+        <p>Saya adalah seorang pelajar yang memiliki minat dalam belajar, teknologi, dan pengembangan diri. Saya senang mencoba hal baru dan terus meningkatkan kemampuan.</p>
+      </section>
+
+      <section>
+        <h3>📄 Biodata</h3>
+        <ul>
+          <li><span>Nama Lengkap:</span> Mutiara Cahaya Agustina Simorangkir</li>
+          <li><span>Tempat, Tanggal Lahir:</span> Cianjur, 10 Agustus 2006</li>
+          <li><span>Alamat:</span> Simallopuk, Kec.Parbuluan 1, Kab.Dairi, Prov. Sumatera Utara Indonesia</li>
+          <li><span>Gmail:</span> mutiarasimorangkir120@gmail.com</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>🎓 Pendidikan</h3>
+        <ul>
+          <li> Institut sains & Teknologi TD.Pardede</li>
+          <li>Target: Membanggakan Kedua Orang tua </li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>💡 Keahlian</h3>
+        <div class="skills">
+          <div class="skill">HTML</div>
+          <div class="skill">Public Speaking</div>
+          <div class="skill">Logika & Numerik</div>
+        </div>
+      </section>
+
+      <footer>
+        © 2026 | Website Biodata Mutiara
+      </footer>
+    </div>
+  </div>
+
+</body>
+</html>
